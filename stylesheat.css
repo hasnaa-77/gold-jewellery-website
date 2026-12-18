@@ -1,0 +1,1964 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter',sans-serif;
+    background-color: rgba(246, 241, 232);
+}
+
+
+.links li{
+margin-right: 30px;
+display: inline-block;
+list-style: none;
+color: white;
+margin-top: 20px;
+font-size: 22px;
+font-family: 'Cormorant Garamond',serif;
+}
+
+
+
+
+
+
+
+
+
+.header{
+
+    background-color: rgb(65, 40, 26);
+    width: 100%;
+    height: 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 20;
+
+
+}
+
+.search-box{
+
+background-color: white;
+width: 210px;
+height: 25px;
+border-radius: 18px;
+margin-left:50px;
+margin-top: -22px;
+
+}
+.header .search-box i{
+    margin-left: 10px;
+    color: rgb(75, 28, 14);
+    margin-top: -22px;
+}
+
+.header .search-box input{
+    border: 0;
+    margin-top: -22px;
+}
+
+.header .fa-solid {
+    color:white;
+    margin-top: 15px;
+    margin-left: 15px;
+    
+}
+
+
+
+.links{
+
+float: right;
+margin-right: 50px;
+margin-top: -45px;
+
+}
+.links a{
+    color: white;
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.links a::after{
+
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: rgb(200, 167, 137);
+    transition: .5s;
+
+}
+.links a:hover::after{
+    width: 100%;
+}
+
+.links a:hover{
+    color:rgb(200, 167, 137) ;
+}
+
+
+
+.line > li{
+    position: relative;
+}
+
+.dropdown{
+    
+    height: 40px;
+}
+
+
+
+
+
+
+
+.dropdown-menu {
+  list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 85%;
+  height: 150px;
+  transform: translateX(-50%);
+  min-width: 170px;
+  width: 40px;
+  background-color:  rgb(65, 40, 26);
+  padding: 6px;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  display: none;
+  border: 1px solid  rgb(98, 62, 41);
+  z-index: 100;
+}
+.dropdown-menu a {
+  background-color:  rgb(65, 40, 26);
+  font-family:'Cormorant Garamond',serif ;
+  font-size: 15px;
+  text-align: center;
+  padding: 7px 10px;
+  border-radius: 2px;
+  transition:  0.2s ;
+  
+}
+
+.dropdown-menu a:hover {
+  color:rgb(200, 167, 137) ;
+  
+}
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+
+
+
+
+
+
+
+
+.gold{
+    position: relative;
+    width: 100%;
+    height: 750px;
+    background-image: url(../images/p1\ H.jpeg) ;
+    background-size: cover;
+    text-align: center;
+    background-position: center;
+}
+
+
+.goldin{
+
+
+position: absolute;
+top:50%;
+left: 50%;
+transform: translate(-50%,-50%);
+
+
+
+}
+
+.opacite{
+
+    width: 100%;
+    height: 100%;
+    background-color: hsla(28, 61%, 22%, 0.4);
+}
+
+
+.gold h1{
+
+color: white;
+margin-top: 20px;
+font-size: 115px;
+font-family: 'Cormorant Garamond',serif;
+letter-spacing: 3px;
+}
+
+.gold p{
+
+color: rgb(232, 230, 200);
+margin-top: 20px;
+font-size: larger;
+font-family:'Cormorant Garamond',serif; 
+
+
+}
+
+.gold .btn2:hover{
+     color: rgb(68, 37, 20);
+    background-color: white;
+}
+
+.gold .btn1:hover{
+
+    color: white;
+background-color: rgb(103, 64, 41);
+}
+
+
+
+
+
+
+
+
+
+
+.gold .btn2{
+
+color: white;
+background-color: rgb(103, 64, 41);
+margin-top: 20px;
+width: 160px;
+height: 40px;
+border: none;
+border-radius: 10px;
+font-family: 'Cormorant Garamond',serif;
+font-size: 20px;
+margin-left: 20px;
+}
+
+.gold .btn1{
+
+    color: rgb(68, 37, 20);
+    background-color: white;
+    margin-top: 20px;
+width: 160px;
+height: 40px;
+border: none;
+border-radius: 10px;
+font-family: 'Cormorant Garamond',serif;
+font-size: 20px;
+}
+
+
+.website-contener{
+
+width: 80%;
+margin: auto;
+
+}
+
+
+.website-parant{
+
+position: relative;
+margin: auto;
+margin-top: 900px;
+
+
+
+
+}
+
+.website-div1::after{
+    content:"" ;
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: -1;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.website-div1:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.website-div1:hover h3{
+    color: rgb(250, 246, 240);
+}
+.website-div1:hover p{
+    color:rgb(207, 198, 184);
+}
+.website-div1:hover a{
+    color:rgb(232, 181, 91);
+}
+
+.website-div2::after{
+    content:"" ;
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: -1;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.website-div2:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.website-div2:hover h3{
+    color: rgb(250, 246, 240);
+}
+.website-div2:hover p{
+    color:rgb(207, 198, 184);
+}
+.website-div2:hover a{
+    color:rgb(232, 181, 91);
+}
+
+.website-div3::after{
+    content:"" ;
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: -1;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.website-div3:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.website-div3:hover h3{
+    color: rgb(250, 246, 240);
+}
+.website-div3:hover p{
+    color:rgb(207, 198, 184);
+}
+.website-div3:hover a{
+    color:rgb(232, 181, 91);
+}
+
+
+
+
+
+
+.website-div1{
+    width: 30%;
+    height: 270;
+    box-sizing: border-box;
+ border: 1px solid rgb(277, 216, 196);
+    display:inline-block;text-align: center;
+background-color: rgb(239, 231, 216);
+ border: 1px solid rgb(176, 123, 63);
+ margin-top: 50px;
+ position: relative;
+z-index: 3;
+}
+
+.website-div1 div{
+    width: 50px;
+    height: 50px;
+    border: 2px solid rgb(176, 123, 63);
+    border-radius: 25px;
+    margin: auto;
+    padding-top: 12px;
+    margin-top: 30px;
+}
+.website-div1 div span{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(154, 123, 63);
+    
+}
+.website-div1 h3{
+    font-family: 'Cormorant Garamond',serif;
+    font-weight: 47px;
+    font-size: 24px;
+    margin-top: 10px;
+}
+.website-div2 h3{
+    font-family: 'Cormorant Garamond',serif;
+    font-weight: 47px;
+    font-size: 24px;
+    margin-top: 10px;
+}
+.website-div3 h3{
+    font-family: 'Cormorant Garamond',serif;
+    font-weight: 47px;
+    font-size: 24px;
+    margin-top: 10px;
+}
+.website-div1 p{
+    margin-top: 10px;
+      color: rgb(90, 82, 72);
+      margin-bottom: 15px;
+}
+.website-div2 p{
+    margin-top: 10px;
+      color: rgb(90, 82, 72);
+      margin-bottom: 15px;
+}
+.website-div3 p{
+    margin-top: 10px;
+      color: rgb(90, 82, 72);
+      margin-bottom: 15px;
+}
+
+
+
+.website-div2{
+width: 30%;
+    height: 270;
+background-color: rgb(239, 231, 216);
+    display:inline-block;
+    margin-right: 5%;
+    margin-left: 5%;
+z-index: 3;
+position: relative;
+   text-align: center;
+    box-sizing: border-box; 
+    padding-top: 30px;
+     border: 1px solid rgb(277, 216, 196);
+    border: 1px solid rgb(176, 123, 63);
+margin-top: 50px;
+}
+
+.website-div2 div{
+    width: 50px;
+    height: 50px;
+    border: 2px solid rgb(176, 138, 62);
+    border-radius: 25px;
+    
+margin: auto;}
+
+.website-div2 div i{
+
+    font-size: 20px;
+    color: rgb(154, 123, 63);
+    margin-top: 15px;
+}
+
+
+
+
+.website-div3{
+width: 30%;
+    height: 270;
+    box-sizing: border-box;
+    z-index: 3;
+    background-color: rgb(239, 231, 216);
+    display:inline-block;text-align: center;
+margin-top: 50px;
+padding-top: 30px;
+    position: relative;
+ border: 1px solid rgb(176, 123, 63);
+
+}
+.website-div3 a{text-decoration: none;
+color: rgb(154, 123, 63);
+
+
+}
+.website-div1 a{text-decoration: none;
+color: rgb(154, 123, 63);
+}
+.website-div2 a{text-decoration: none;
+color: rgb(154, 123, 63);
+}
+
+.website-div3 div{
+    width: 50px;
+    height: 50px;
+    
+    border-radius: 25px;
+    margin: auto;
+border: 2px solid rgb(176, 138, 62);
+}
+
+.website-div3 div i{
+
+    font-size: 20px;
+    color: rgb(154, 123, 63);
+margin-top: 15px;}
+
+
+
+
+.website-contener h2{
+
+margin-bottom: 100px;
+text-align: center;
+margin-top: 120px;
+font-family: 'Cormorant Garamond',serif;
+font-size: 40px;
+
+
+
+}
+.website-contener .line{
+
+    width: 70px;
+    height: 2px;
+    background-color: rgb(176, 138, 62);
+    margin: auto;
+    margin-top: -80px;
+    
+}
+
+
+
+
+.works-contener{
+
+
+width: 100%;
+height: 750px;
+
+margin-top: 150px;
+background-color: rgb(246, 241, 232);
+
+
+}
+.works-contener i{
+
+color: rgb(123, 87, 53);
+font-size: 30px;
+text-align: center;
+}
+.works-contener h2{
+    text-align: center;
+    color: #7d3737;
+}
+
+
+
+
+.works-contener .icon{
+    width: 90px;
+    height: 30px;
+   margin: auto;
+margin-top: 50px;
+}
+
+
+
+
+
+.works-perant1{
+
+margin: auto;
+position: relative;
+width: 80%;
+height: 400px;
+padding-top: 50px;
+
+
+
+}
+
+.works-perant1 .div1{
+padding-top: 50px;
+float: left;
+width: 30%;
+height: 250px;
+background-image: url(../images/p2\ j.jpeg);
+background-size: cover;
+margin-top: 60px;
+}
+
+.works-perant1 .div2{
+
+float: left;
+width: 30%;
+height: 250px;
+background-image: url(../images/p1\ g.jpeg);
+background-size: cover;
+margin-left: 5%;
+margin-right: 5%;
+background-position: center;
+margin-top: 60px;
+}
+
+.works-perant1  .div3{
+
+float: left;
+width: 30%;
+height: 250px;
+background-image: url(../images/p3\ j.jpeg);
+background-size: cover;
+background-position: center;
+margin-top: 60px;
+}
+
+.works-perant1 h2{
+
+text-align: center;
+font-family: 'Cormorant Garamond',serif;;
+font-size: 40px;
+
+
+}
+
+.works-perant1 .line{
+
+    width: 50px;
+    height: 2px;
+    background-color: rgb(176, 138, 62);
+    margin: auto;
+    margin-top: 10px;
+}
+
+
+.works-perant2{
+
+width: 80%;
+height: 300px;
+margin: auto;
+
+
+}
+
+.works-perant2 .div1{
+
+width: 30%;
+height: 250px;
+float: left;
+background-image: url(../images/p4\ g.jpeg);
+margin-top: 50px;
+background-position: center;
+background-size: cover;
+}
+
+
+.works-perant2 .div2{
+
+width: 30%;
+height: 250px;
+float: left;
+background-image: url(../images/p4\ j.jpeg);
+margin-left: 5%;
+margin-right: 5%;
+margin-top: 50px;
+background-position: center;
+background-size: cover;
+
+
+}
+
+.works-perant2 .div3{
+
+width: 30%;
+height: 250px;
+float: left;
+background-image: url(../images/p5\ g.jpeg);
+margin-top: 50px;
+background-position: center;
+background-size: cover;
+
+
+}
+
+
+
+.contener-offer{
+
+width: 100%;
+height: 550px;
+margin-top: 130px;
+
+
+}
+
+.contener-offer h3{
+    font-family: 'Cormorant Garamond',serif ;
+    color: rgb(44, 37, 23);
+    font-size: 25px;
+    margin-top: 8px;
+     position: relative;
+     z-index: 1;
+    margin-left: 30px;
+}
+.contener-offer p{
+    font-family: 'Cormorant Garamond',serif ;
+    color: rgb(50, 59, 63);
+margin-top: 7px;
+    position: relative;
+     z-index: 1;
+    margin-left: 30px;
+     
+}
+.contener-offer i{
+    font-size: 20px;
+    color: rgb(167, 141, 87);
+    margin-left: 20px;
+         position: relative;
+     z-index: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.perant1-offer{
+
+width: 70%;
+margin: auto;
+height: 300px;
+
+}
+.contener-offer .div1::after{
+    content:"" ;
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.contener-offer .div1:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.contener-offer .div1:hover h3{
+    color: rgb(250, 246, 240);
+
+}
+.contener-offer .div1:hover p{
+    color:rgb(207, 198, 184);
+    
+}
+.contener-offer .div1:hover i{
+    color:rgb(232, 181, 91);
+     
+}
+
+.contener-offer .div2::after{
+    content:"" ;
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.contener-offer .div2:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.contener-offer .div2:hover h3{
+    color: rgb(250, 246, 240);
+}
+.contener-offer .div2:hover p{
+    color:rgb(207, 198, 184);
+}
+.contener-offer .div2:hover i{
+    color:rgb(232, 181, 91);
+}
+.contener-offer .div3::after{
+    content:"" ;
+    position: absolute;
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.contener-offer .div3:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.contener-offer .div3:hover h3{
+    color: rgb(250, 246, 240);
+}
+.contener-offer .div3:hover p{
+    color:rgb(207, 198, 184);
+}
+.contener-offer .div3:hover i{
+    color:rgb(232, 181, 91);
+}
+
+
+
+
+
+
+
+.perant1-offer .div1{
+ border: 1px solid rgb(176, 123, 63);
+float: left;
+width: 30%;
+height: 180px;
+position: relative;
+background-color: rgb(239, 231, 216);
+margin-top: 50px;
+padding-top: 30px;
+}
+
+.perant1-offer .div2{
+ border: 1px solid rgb(176, 123, 63);
+float: left;
+width: 30%;
+height: 180px;
+position: relative;
+background-color: rgb(239, 231, 216);
+margin-left: 5%;
+margin-right: 5%;margin-top: 50px;
+padding-top: 30px;
+}
+
+.perant1-offer .div3{
+ border: 1px solid rgb(176, 123, 63);
+float: left;
+width: 30%;
+height: 180px;
+position: relative;
+background-color: rgb(239, 231, 216);
+margin-top: 50px;
+padding-top: 30px;
+}
+
+
+.perant1-offer h2{
+
+
+text-align: center;
+padding-top: 40px;
+font-family: 'Cormorant Garamond',serif;
+font-size: 40px;
+
+
+}
+
+
+
+.perant2-offer{
+
+
+
+width: 70%;
+margin: auto;
+height: 250px;
+
+
+
+
+
+}
+
+
+
+.perant2-offer .div1{
+ border: 1px solid rgb(176, 123, 63);
+float: left;
+width: 30%;
+height: 180px;
+position: relative;
+background-color: rgb(239, 231, 216);
+margin-top: 50px;
+padding-top: 30px;
+}
+
+.perant2-offer .div2{
+ border: 1px solid rgb(176, 123, 63);
+float: left;
+width: 30%;
+height: 180px;
+position: relative;
+background-color: rgb(239, 231, 216);
+margin-left: 5%;
+margin-right: 5%;margin-top: 50px;
+padding-top: 30px;
+}
+
+.perant2-offer .div3{
+ border: 1px solid rgb(176, 123, 63);
+float: left;
+width: 30%;
+height: 180px;
+position: relative;
+background-color: rgb(239, 231, 216);
+margin-top: 50px;
+padding-top: 30px;
+}
+
+.perant1-offer .line{
+
+width: 60px;
+height: 2px;
+background-color: rgb(176, 138, 62);
+margin: auto;
+margin-top: 10px;
+
+}
+
+
+.choose-contener{
+
+width: 100%;
+margin-top: 150px;
+
+}
+
+.choose-contener .div1{
+
+float: left;
+width: 40%;
+height: 400px;
+padding: 50px;
+margin-top: 25px;
+padding-left: 0;
+}
+
+
+.choose-contener .div2{
+
+float: left;
+width: 25%;
+height: 430px;
+background-image: url(../images/p1\ C.jpeg);
+background-position: center;
+background-size: cover;
+margin-left: 420px;
+margin-top: 50px;
+
+
+}
+
+.choos-parent{
+
+width: 80%;
+height: 500px;
+margin: auto;
+
+
+}
+
+
+
+
+
+.choose-contener .div1 p{
+font-size: 17px;
+font-family: 'Cormorant Garamond',serif;
+color:rgb(75, 69, 60);
+    margin-top: 25px;
+    font-weight: 100px;
+}
+
+.choose-contener .div1 li{
+    margin-top: 20px;
+    list-style: none;
+color:rgb(75, 69, 60);
+
+}
+ .choose-contener .div1 .line{
+
+    height: 2px;
+    width: 40px;
+    background-color: rgb(176, 138, 62);
+margin-top: 10px;
+
+}
+.choose-contener .div1 h2{
+
+    font-family: 'Cormorant Garamond',serif;
+    font-size: 44px;
+    font-weight: 35px;
+}
+
+.contener-photo1{
+
+background-image: url(../images/p2\ f.jpeg);
+background-attachment: fixed;
+width: 100%;
+height: 250px;
+margin-top: 200px;
+margin-bottom: 200px;
+background-size: cover;
+padding-top: 100px;
+position: relative;
+
+
+}
+.parent-photo1{
+width: 85%;
+height: 100px;
+margin: auto;
+
+
+}
+.parent-photo1 .div1{
+
+float: left;
+width: 20%;
+height: 60px;
+text-align: center;
+
+}
+.parent-photo1 .div2{
+
+float: left;
+width: 20%;
+height: 60px;
+text-align: center;
+margin-left: 5%;
+margin-right: 5%;
+
+}
+.parent-photo1 .div3{
+
+float: left;
+width: 20%;
+height: 60px;
+text-align: center;
+margin-left: 5%;
+margin-right: 5%;
+
+}
+.parent-photo1 .div4{
+
+float: left;
+width: 20%;
+height: 60px;
+text-align: center;
+
+}
+.parent-photo1 .div4 h4{
+
+    color: rgb(217, 185, 120);
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 37px;
+    
+}
+.parent-photo1 .div2 h4{
+
+    color: rgb(217, 185, 120);
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 37px;
+}
+.parent-photo1 .div3 h4{
+
+    color: rgb(217, 185, 120);
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 37px;
+}
+.parent-photo1 .div1 h4{
+
+    color: rgb(217, 185, 120);
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 37px;
+}
+
+
+.opacity{
+position: absolute;
+    width: 100%;
+    z-index: 0;
+    height: 100%;
+    background-color: hsla(28, 61%, 22%, 0.4);
+    margin-top: -100px;
+    opacity: .4;
+}
+.parent-photo1 .div1 p{
+
+color: rgb(213, 203, 184);
+font-family:'Cormorant Garamond',serif  ;
+font-size: 20px;
+
+
+
+}
+.parent-photo1 .div2 p{
+
+color: rgb(213, 203, 184);
+font-family:'Cormorant Garamond',serif  ;
+font-size: 20px;
+
+
+}
+.parent-photo1 .div3 p{
+
+color: rgb(213, 203, 184);
+font-family:'Cormorant Garamond',serif  ;
+font-size: 20px;
+
+
+}
+.parent-photo1 .div4 p{
+
+color: rgb(213, 203, 184);
+font-family:'Cormorant Garamond',serif  ;
+font-size: 20px;
+
+
+}
+.contener-price{
+
+    width: 100%;
+    height: 500px;
+    
+}
+
+.parent-price{
+text-align: center;
+    width: 85%;
+    margin: auto;
+    
+}
+
+
+.parent-price .div1::after{
+    content:"" ;
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.parent-price .div1:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.parent-price .div1:hover h3{
+    color: rgb(250, 246, 240);
+
+}
+.parent-price .div1:hover p{
+    color:rgb(207, 198, 184);
+    
+}
+.parent-price .div1:hover span{
+    color:rgb(232, 181, 91);
+     
+}
+.parent-price .div2::after{
+    content:"" ;
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.parent-price .div2:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.parent-price .div2:hover h3{
+    color: rgb(250, 246, 240);
+
+}
+.parent-price .div2:hover p{
+    color:rgb(207, 198, 184);
+    
+}
+.parent-price .div2:hover span{
+    color:rgb(232, 181, 91);
+     
+}
+.parent-price .div3::after{
+    content:"" ;
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.parent-price .div3:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.parent-price .div3:hover h3{
+    color: rgb(250, 246, 240);
+
+}
+.parent-price .div3:hover p{
+    color:rgb(207, 198, 184);
+    
+}
+.parent-price .div3:hover span{
+    color:rgb(232, 181, 91);
+     
+}
+
+
+
+
+
+
+
+
+
+
+
+.parent-price .div1{
+padding-top: 30px;
+float: left;
+width: 30%;
+height: 350px;
+position: relative;
+background-color: rgb(239, 231, 216) ;
+margin-top: 60px;
+border: 1px solid rgb(176, 123, 63);
+text-align: center;
+}
+.parent-price .div2{
+padding-top: 30px;
+float: left;
+width: 30%;
+height: 350px;
+position: relative;
+background-color: rgb(239, 231, 216) ;
+margin-left: 5%;
+border: 1px solid rgb(176, 123, 63);
+margin-right: 5%;
+margin-top: 60px;
+text-align: center;
+}
+.parent-price .div3{
+padding-top: 30px;
+float: left;
+width: 30%;
+position: relative;
+border: 1px solid rgb(176, 123, 63);
+height: 350px;
+background-color: rgb(239, 231, 216);
+text-align: center;
+margin-top: 60px;
+}
+.parent-price h2{
+    font-family: 'Cormorant Garamond',serif;
+    font-size: 40px;
+}
+.parent-price h3{
+text-transform: uppercase;
+    font-family:'Cormorant Garamond',serif ;
+    color: rgb(154, 123, 63);
+    position: relative;
+    z-index: 1;
+    font-size: 20px;
+}
+.parent-price p{
+position: relative;
+    z-index: 1;
+    font-family:'Cormorant Garamond',serif ;
+    margin-top: 7px;
+    font-size: 20px;
+}
+.parent-price .span1{
+position: relative;
+    z-index: 1;
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 60px;
+}
+.parent-price .span2{
+margin-left: 8px;
+position: relative;
+    z-index: 1;
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 13px;
+}
+.parent-price button{
+    width: 200px;
+    height: 50px;
+    position: relative;
+    z-index: 1;
+    margin-top: 20px;
+    border: 1px solid rgb(176, 138, 62);
+    color: rgb(176, 138, 62);
+}
+.parent-price .line{
+    width: 40px;
+    height: 2px;
+    background-color: rgb(176, 138, 62);
+    margin: auto;
+}
+
+.contener-photo2{
+margin-top: 100px;
+background-image: url(../images/p7f.jpeg);
+background-attachment: fixed;
+width: 100%;
+height: 320px;
+margin-top: 200px;
+margin-bottom: 200px;
+background-size: cover;
+position: relative;
+
+
+}
+.contener-photo2 .opacity{
+
+background-color: rgb(0, 0, 0,.9);
+   width: 100%;
+    margin-top: 0px;
+    height: 100%;
+}
+
+.parent-photo2{
+padding-top: 80px;
+    width: 80%;
+margin: auto;
+    height: 300px;
+    margin-top: -60px;
+   
+    
+}
+.parent-photo2 .div1{
+margin-top: 50px;
+    width: 45%;
+    float: left;
+    background-color: rgb(18, 12, 7,.7);
+    margin-right: 5%;
+    height: 150px;
+    border: 1px solid rgb(227, 216, 196);
+    
+}
+.parent-photo2 .div1 .div11{
+    float: left;
+    width: 70%;
+    height: 150px;
+    
+margin-left: 20px;
+}
+.parent-photo2 .div1 .photo-nour{
+float: left;
+width: 90px;
+margin-left: 20px;
+margin-top: 35px;
+height: 90px;
+border: 1px solid rgb(227, 216, 196);
+border-radius: 45px;
+background-image: url(../images/p2\ p.jpeg);
+background-size: cover;
+}
+.parent-photo2 .div2{
+margin-top: 50px;
+    width: 45%;
+    float: left;
+    margin-left: 5%;
+    background-color: rgb(18, 12, 7,.7);
+    border: 1px solid rgb(227, 216, 196);
+    height: 150px;
+    
+}
+.parent-photo2 .div2 .div22{
+    float: left;
+    width: 70%;
+    height: 150px;
+    
+    
+margin-left: 20px;
+}
+.parent-photo2 .div2 .photo-khalid{
+float: left;
+width: 90px;
+border: 1px solid rgb(227, 216, 196);
+height: 90px;
+margin-left: 20px;
+margin-top: 35px;
+border-radius: 45px;
+background-image: url(../images/p1\ p.jpeg);
+background-size: cover;
+}
+.parent-photo2 h2{
+    text-align: center;
+    margin-top: -40px;
+    font-family: 'Cormorant Garamond',serif;
+    font-size: 40px;
+    color: rgb(44, 37, 23);
+}
+.parent-photo2 .line{
+    width: 50px;
+    height: 2px;
+    background-color: rgb(217, 185, 120);
+    margin: auto;
+}
+.parent-photo2 h3{
+margin-top: 15px;
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 25px;
+    color: white;
+}
+.parent-photo2 .p1{
+
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 17px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: rgb(154, 123, 63);
+}
+.parent-photo2 .p2{
+margin-top: 10px;
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 15px;
+    color: white;
+}
+.contener-news{
+    width: 100%;
+    height: 600px;
+    padding-top: 140px;
+    
+}
+.parent-news{
+
+width: 90%;
+margin: auto;
+
+}
+
+.parent-news .div1::after{
+    content:"" ;
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.parent-news .div1:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.parent-news .div1:hover h3{
+    color: rgb(250, 246, 240);
+
+}
+.parent-news .div1:hover p{
+    color:rgb(207, 198, 184);
+    
+}
+.parent-news .div1:hover a{
+    color:rgb(232, 181, 91);
+     
+}
+.parent-news .div2::after{
+    content:"" ;
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.parent-news .div2:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.parent-news .div2:hover h3{
+    color: rgb(250, 246, 240);
+
+}
+.parent-news .div2:hover p{
+    color:rgb(207, 198, 184);
+    
+}
+.parent-news .div2:hover a{
+    color:rgb(232, 181, 91);
+     
+}
+.parent-news .div3::after{
+    content:"" ;
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.parent-news .div3:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.parent-news .div3:hover h3{
+    color: rgb(250, 246, 240);
+
+}
+.parent-news .div3:hover p{
+    color:rgb(207, 198, 184);
+    
+}
+.parent-news .div3:hover a{
+    color:rgb(232, 181, 91);
+     
+}
+
+
+
+
+
+
+
+.parent-news .div1{
+position: relative;
+    float: left;
+    width: 30%;
+    height: 450px;
+    background-color: rgb(239, 231, 216);
+    border: rgb(245, 238, 226);
+    margin-top: 50px;
+    border: 1px solid rgb(176, 123, 63);
+}
+.parent-news .div2{
+border: rgb(245, 238, 226);
+    float: left;
+    width: 30%;
+    margin-left: 5%;
+    margin-right: 5%;
+    position: relative;
+     margin-top: 50px;
+    height: 450px;
+    background-color: rgb(239, 231, 216);
+    border: 1px solid rgb(176, 123, 63);
+}
+.parent-news .div3{
+border: rgb(245, 238, 226);
+    float: left;
+    position: relative;
+    width: 30%;
+    border: 1px solid rgb(176, 123, 63);
+     margin-top: 50px;
+    height: 450px;
+    background-color: rgb(239, 231, 216);
+}
+.parent-news .div1 .photo1{
+position: relative;
+z-index: 1;
+width: 85%;
+margin: auto;
+margin-top: 30px;
+height: 250px;
+background-image: url(../images/p2n.jpeg);
+background-size: cover;
+background-position: center;
+}
+.parent-news .div2 .photo2{
+margin: auto;
+margin-top: 30px;
+position: relative;
+z-index: 1;
+width: 85%;
+height: 250px;
+background-image: url(../images/p1\ n.jpeg);
+background-size: cover;
+background-position: center;
+}
+.parent-news .div3 .photo3{
+margin: auto;
+margin-top: 30px;
+width: 85%;
+position: relative;
+z-index: 1;
+height: 250px;
+background-image: url(../images/p5n.jpeg);
+background-size: cover;
+background-position: center;
+}
+.parent-news h2{
+    text-align: center;
+    font-family: 'Cormorant Garamond',serif ;
+    
+    font-size: 40px;
+}
+.parent-news .line{
+    width: 50px;
+    height: 2px;
+    background-color: rgb(150, 138, 120);
+
+    margin: auto;
+}
+.parent-news h3{
+font-family: 'Cormorant Garamond',serif ;
+    margin-top: 20px;
+    position: relative;
+    z-index: 1;
+    font-size: 25px;
+margin-left: 20px;
+}
+.parent-news p{
+font-family: 'Cormorant Garamond',serif ;
+    margin-top: 15px;
+    font-size: 17px;
+  position: relative;
+    z-index: 1;   
+    margin-left: 20px;
+margin-bottom: 17px;
+}
+.parent-news a{
+font-family: 'Cormorant Garamond',serif ;
+    margin-left: 20px;
+    font-size: 17px;
+     position: relative;
+    z-index: 1;
+text-decoration: none;
+color: rgb(154, 123, 63);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contener-team{
+
+    width: 100%;
+    margin-top: 250px;
+    height: 600px;
+    
+}
+
+.parent-team{
+    width: 80%;
+    height: 600px;
+    
+margin: auto;
+}
+
+.parent-team .div1{
+    margin: auto;
+margin-top: 100px;
+float: left;
+background-color: rgb(239, 231, 216);
+    border: 1px solid rgb(176, 123, 63);
+padding: 20px 15px;
+width: 30%;
+position: relative;
+
+
+}
+
+.parent-team .div2::after{
+    content:"" ;
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.parent-team .div2:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.parent-team .div2:hover h3{
+    color: rgb(250, 246, 240);
+
+}
+.parent-team .div2:hover p{
+    color:rgb(207, 198, 184);
+    
+}
+
+.parent-team .div1::after{
+    content:"" ;
+    position: absolute;
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+     transition: .6s;
+     z-index: 0;
+    background-color:rgb(39, 18, 18);
+    opacity: .8;
+}
+.parent-team .div1:hover::after{
+    width: 100%;
+    height: 100%;
+    
+}
+.parent-team .div1:hover h3{
+    color: rgb(250, 246, 240);
+
+}
+.parent-team .div1:hover p{
+    color:rgb(207, 198, 184);
+    
+}
+
+
+
+
+
+
+
+
+
+
+.parent-team .div2{
+    margin: auto;
+margin-top: 100px;
+float: left;
+background-color: rgb(239, 231, 216);
+    border: 1px solid rgb(176, 123, 63);
+margin-left: 5%;
+margin-right: 5%;
+width: 30%;
+position: relative;
+padding: 20px 15px;
+
+}
+.parent-team .photo{
+margin: auto;
+background-color: azure;
+height: 250px;
+width: 80%;
+position: relative;
+z-index: 3;
+overflow: hidden;
+}
+
+.parent-team .photo img{
+display: block;
+    width: 100%;
+    margin: auto;
+    height: 250px;
+    
+    
+}
+.parent-team .photo .icons{
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 90px;
+    width: 30px;
+    background-color: rgb(64, 47, 43);
+    visibility: hidden;
+}
+.parent-team .photo i{
+    text-align: center;
+color: wheat;
+margin-top: 9px;
+    display: block;
+    z-index: 3;
+    font-size: 18px;
+
+}
+.parent-team .photo a{
+    text-decoration: none;
+}
+.parent-team .div2:hover  .icons{
+    visibility: visible;
+}
+.parent-team .div1:hover  .icons{
+    visibility: visible;
+}
+
+.parent-team .photo .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(44, 32, 27,.5);
+    
+visibility: hidden;
+
+}
+
+.parent-team .div1:hover .overlay{
+visibility: visible;
+    
+}
+.parent-team .div2:hover .overlay{
+visibility: visible;
+    
+}
+
+
+
+.parent-team h3{
+    text-align: center;
+    margin-top: 20px;
+    font-family:'Cormorant Garamond',serif ;
+    font-size: 25px;
+    position: relative;
+    z-index: 3;
+}
+.parent-team p{
+    text-align: center;
+    margin-top: 5px;
+    font-family: 'Cormorant Garamond',serif ;
+    font-size: 18;
+     position: relative;
+    z-index: 3;
+}
+.parent-team h2{
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Cormorant Garamond',serif ;
+    font-size: 40;
+}
+
+.parent-team .line{
+
+width: 60px;
+height: 2px;
+background-color: rgb(176, 138, 62);
+margin: auto;
+margin-top: 10px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.contener-AURUM{
+text-align: center;
+width: 100%;
+height: 380PX;
+margin-top: 250px;
+background-color: rgb(44, 30, 23);
+
+}
+.contener-AURUM .photo{
+margin-top: 20px;
+    background-image: url(../images/p1a.jpeg);
+    width: 150px;
+    height: 100px;
+    background-size: cover;
+    border-radius: 10px;
+    margin: auto;
+}
+.contener-AURUM p{
+    margin-top: 20px;
+    
+    color: rgb(176, 141, 87);
+    font-family:'Cormorant Garamond',serif  ;
+}
+  .contener-AURUM i{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: rgb(176, 141, 87);
+    font-size: 30px;
+}  
+.contener-AURUM hr{
+    margin-top: 37px;
+    border: 1px solid rgb(176, 141, 87);
+    
+    
+}
+.contener-AURUM h2{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: rgb(176, 141, 87);
+    font-size: 30px;
+     font-family:'Cormorant Garamond',serif  ;
+}  
+.contener-AURUM span{
+    margin-top: 20px;
+    color: rgb(176, 141, 87);
+    font-family:'Cormorant Garamond',serif  ;
+    margin-bottom: 30px;
+}
+.contener-AURUM a{
+    margin-top: 20px;
+    color: rgb(176, 141, 87);
+    font-family:'Cormorant Garamond',serif  ;
+    text-decoration: none;
+    margin-left: 20px;
+    margin-bottom: 30px;
+}
